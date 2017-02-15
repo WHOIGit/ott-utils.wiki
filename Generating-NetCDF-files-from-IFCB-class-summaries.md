@@ -1,6 +1,8 @@
-Make sure you have the Python packages `Munch` and `PyYAML` installed (depending on platform you may need to run this using `sudo`).
+Required Python packages:
 
-    pip install Munch PyYAML
+* netCDF4
+* Munch
+* PyYAML
 
 Clone this repository, making sure to use the `--recursive` flag.
 
