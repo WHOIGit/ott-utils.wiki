@@ -12,7 +12,7 @@ Clone this repository, making sure to use the `--recursive` flag.
 
 Inside the cloned directory, edit `config.yml` with correct metadata for your deployment.
 
-Run `classsummary2netcdf.py` specifying input and output directories. The input directory should contain files with names like `summary_all2015TB.mat`. If the output directory does not exist, it will be created.
+Run `classsummary2netcdf.py` specifying input and output directories. The input directory should contain files with names like `summary_allTB2015.mat`. If the output directory does not exist, it will be created.
 
     python classsummary2netcdf.py my_input_dir my_output_dir
 
