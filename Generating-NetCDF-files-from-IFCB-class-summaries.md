@@ -1,5 +1,7 @@
 Required Python packages:
 
+* scipy
+* Pandas
 * netCDF4
 * Munch
 * PyYAML
