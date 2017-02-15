@@ -1,8 +1,8 @@
-Make sure you have the Python packages `Munch` and `PyYAML` installed
+Make sure you have the Python packages `Munch` and `PyYAML` installed (depending on platform you may need to run this using `sudo`).
 
     pip install Munch PyYAML
 
-Clone this repository, making sure to use the --recursive flag
+Clone this repository, making sure to use the `--recursive` flag.
 
     git clone --recursive https://github.com/joefutrelle/ott-utils
 
