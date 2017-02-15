@@ -10,7 +10,7 @@ Clone this repository, making sure to use the `--recursive` flag.
 
     git clone --recursive https://github.com/joefutrelle/ott-utils
 
-Inside the cloned directory, edit `config.yml` with correct metadata for your deployment. Important metadata fields include geolocation and the frequency of time binning.
+Inside the cloned directory, edit `config.yml` and modify the metadata entries for your deployment. In addition to metadata you can specify a time binning frequency and a threshold type to use (leave blank for default, or specify "opt" or "adhoc").
 
 Run `classsummary2netcdf.py` specifying input and output directories. The input directory should contain files with names like `summary_allTB2015.mat`. If the output directory does not exist, it will be created.
 
