@@ -13,6 +13,8 @@ python setup.py develop
 
 ## Configure ott-utils
 
+With the `ott-pocean` environment activated:
+
 ```
 git clone https://github.com/joefutrelle/ott-utils
 cd ott-utils
