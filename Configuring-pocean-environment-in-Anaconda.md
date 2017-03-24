@@ -9,6 +9,8 @@ conda install --file requirements.txt
 python setup.py develop
 ```
 
+> Note: the last step may fail pending resolution of [this issue](https://github.com/pyoceans/pocean-core/issues/19), a workaround is to edit `README.md` and remove the non-printing characters.
+
 ## Configure ott-utils
 
 ```
