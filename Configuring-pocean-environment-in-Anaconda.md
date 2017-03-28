@@ -1,3 +1,9 @@
+## Add conda-forge
+
+```
+conda config --add channels conda-forge
+```
+
 ## Configure pocean-core
 
 ```
